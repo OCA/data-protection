@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <!-- Copyright 2018 Tecnativa - Jairo Llopis
      Copyright 2025 Juan Jose Bautista - Aulora AG.
      License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
 <data>
-    <record model="ir.ui.view" id="activity_form">
+    <record id="activity_form" model="ir.ui.view">
         <field name="name">Privacy Activity Form</field>
         <field name="model">privacy.activity</field>
         <field name="arch" type="xml">
@@ -68,7 +68,7 @@
             </form>
         </field>
     </record>
-    <record model="ir.ui.view" id="activity_tree">
+    <record id="activity_tree" model="ir.ui.view">
         <field name="name">Privacy Activity List</field>
         <field name="model">privacy.activity</field>
         <field name="arch" type="xml">
@@ -79,7 +79,7 @@
             </list>
         </field>
     </record>
-    <record model="ir.ui.view" id="activity_search">
+    <record id="activity_search" model="ir.ui.view">
         <field name="name">Privacy Activity Search</field>
         <field name="model">privacy.activity</field>
         <field name="arch" type="xml">
@@ -119,9 +119,9 @@
         </field>
     </record>
     <menuitem
+        id="menu_privacy_activity"
         action="activity_action"
         groups="group_data_protection_user"
-        id="menu_privacy_activity"
         parent="menu_data_protection_master_data"
     />
 </data>

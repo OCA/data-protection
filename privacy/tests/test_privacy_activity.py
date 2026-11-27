@@ -8,6 +8,9 @@ from odoo.addons.base.tests.common import BaseCommon
 
 
 class TestPrivacyActivity(BaseCommon):
+    # Setup runs as superuser; the access checks use explicit with_user() users.
+    _test_user_groups = None
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()

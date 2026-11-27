@@ -23,7 +23,6 @@ class PrivacyActivity(models.Model):
     )
     controller_id = fields.Many2one(
         comodel_name="res.partner",
-        string="Controller",
         required=True,
         default=lambda self: self._default_controller_id(),
         help="Whoever determines the purposes and means of the processing "
